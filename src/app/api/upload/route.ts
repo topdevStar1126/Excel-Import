@@ -2,6 +2,10 @@ import { NextRequest, NextResponse } from "next/server";
 import * as XLSX from "xlsx";
 import { setJob, type ImportJob } from "@/lib/store";
 
+// Allow up to 10MB uploads on Vercel
+export const runtime = "nodejs";
+export const maxDuration = 30;
+
 export async function POST(req: NextRequest) {
   try {
     const formData = await req.formData();
