@@ -1,0 +1,13 @@
+Record ID,Date,Category,Description,Amount,Qty,Unit
+SKU-001,2024-01-15,Electronics,Wireless Mouse,29.99,100,pcs
+SKU-002,2024-01-15,Electronics,USB-C Cable,12.50,250,pcs
+SKU-003,2024-01-16,Furniture,Standing Desk,499.00,10,pcs
+SKU-004,2024-01-16,Electronics,Mechanical Keyboard,89.99,50,pcs
+SKU-005,2024-01-17,Office,Printer Paper A4,8.99,500,ream
+SKU-006,2024-01-17,Electronics,Monitor 27",349.00,25,pcs
+SKU-007,2024-01-18,Furniture,Office Chair,299.00,15,pcs
+SKU-008,2024-01-18,Office,Whiteboard Markers,4.50,200,pack
+SKU-003,2024-01-16,Furniture,Standing Desk (DUPLICATE),499.00,10,pcs
+SKU-009,2024-01-19,Electronics,,79.99,30,pcs
+SKU-010,2024-01-19,Office,Stapler,not-a-number,100,pcs
+SKU-011,,Electronics,Webcam HD,59.99,75,pcs
